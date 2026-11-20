@@ -132,7 +132,8 @@
       {
         "tab": "Legal",
         "pages": [
-          "legal/overview"
+          "legal/overview",
+          "legal/anti-spam-policy"
         ]
       }
     ]
