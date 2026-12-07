@@ -1,0 +1,10 @@
+# robots.txt для https://docs.billions.works
+# Черновик. Размещается в корне поддомена: https://docs.billions.works/robots.txt
+
+User-agent: *
+Allow: /
+
+# Не закрывать скрипты и стили документации (/_next/, /assets/ и т. п.)
+
+Sitemap: https://docs.billions.works/sitemap.xml
+# Описание документации для ИИ: https://docs.billions.works/llms.txt

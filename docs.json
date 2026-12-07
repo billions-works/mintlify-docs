@@ -28,6 +28,170 @@
   },
   "seo": {
     "indexing": "all",
+    "paths": [
+      {
+        "path": "developer/overview",
+        "metatags": {
+          "keywords": "Billions API, stablecoin payment API, payment integration"
+        }
+      },
+      {
+        "path": "integration/overview",
+        "metatags": {
+          "keywords": "stablecoin payment integration, crypto payment API integration"
+        }
+      },
+      {
+        "path": "integration/prerequisites",
+        "metatags": {
+          "keywords": "payment API credentials, API integration setup"
+        }
+      },
+      {
+        "path": "integration/payment-flow",
+        "metatags": {
+          "keywords": "stablecoin payment flow, hosted payment page, invoice API"
+        }
+      },
+      {
+        "path": "integration/unified-merchant-api",
+        "metatags": {
+          "keywords": "merchant payment API, crypto payment API, payment module API"
+        }
+      },
+      {
+        "path": "integration/callbacks-and-security",
+        "metatags": {
+          "keywords": "payment webhooks, payment callback security, invoice verification API"
+        }
+      },
+      {
+        "path": "integration/go-live-checklist",
+        "metatags": {
+          "keywords": "payment gateway integration checklist, payment API production"
+        }
+      },
+      {
+        "path": "integration/sandbox-testing",
+        "metatags": {
+          "keywords": "payment gateway sandbox, test crypto payments, Sepolia testing"
+        }
+      },
+      {
+        "path": "api/overview",
+        "metatags": {
+          "keywords": "Billions Public API, stablecoin payment API, crypto API"
+        }
+      },
+      {
+        "path": "api/create-invoice",
+        "metatags": {
+          "keywords": "create invoice API, stablecoin invoice API, USDT payment invoice"
+        }
+      },
+      {
+        "path": "api/statuses",
+        "metatags": {
+          "keywords": "invoice status API, payment status webhook, withdrawal status"
+        }
+      },
+      {
+        "path": "api/request-signing",
+        "metatags": {
+          "keywords": "HMAC-SHA256 API signing, API request authentication"
+        }
+      },
+      {
+        "path": "api/withdrawals-and-refunds",
+        "metatags": {
+          "keywords": "crypto withdrawal API, fiat refund API, payment refund API"
+        }
+      },
+      {
+        "path": "examples/create-an-invoice",
+        "metatags": {
+          "keywords": "create payment invoice example, stablecoin invoice SDK"
+        }
+      },
+      {
+        "path": "examples/handle-a-callback",
+        "metatags": {
+          "keywords": "payment callback example, verify payment webhook"
+        }
+      },
+      {
+        "path": "examples/get-invoices-from-api",
+        "metatags": {
+          "keywords": "retrieve invoices API, payment invoice lookup"
+        }
+      },
+      {
+        "path": "sdks/overview",
+        "metatags": {
+          "keywords": "stablecoin payment SDK, crypto payment SDK, payment SDK"
+        }
+      },
+      {
+        "path": "sdks/typescript",
+        "metatags": {
+          "keywords": "TypeScript payment SDK, crypto payment integration TypeScript"
+        }
+      },
+      {
+        "path": "sdks/python",
+        "metatags": {
+          "keywords": "Python payment SDK, crypto payment API Python"
+        }
+      },
+      {
+        "path": "sdks/php",
+        "metatags": {
+          "keywords": "PHP payment SDK, crypto payment gateway PHP"
+        }
+      },
+      {
+        "path": "store-integrations/overview",
+        "metatags": {
+          "keywords": "stablecoin payment plugins, crypto payment integrations"
+        }
+      },
+      {
+        "path": "store-integrations/woocommerce",
+        "metatags": {
+          "keywords": "WooCommerce USDT plugin, WooCommerce crypto payments, WooCommerce stablecoin gateway"
+        }
+      },
+      {
+        "path": "store-integrations/billmanager",
+        "metatags": {
+          "keywords": "BILLmanager payment module, BILLmanager crypto payments"
+        }
+      },
+      {
+        "path": "store-integrations/whmcs",
+        "metatags": {
+          "keywords": "WHMCS USDT, WHMCS crypto payment gateway, WHMCS stablecoin payments"
+        }
+      },
+      {
+        "path": "store-integrations/tilda",
+        "metatags": {
+          "keywords": "Tilda payment gateway, Tilda crypto payments, Tilda USDT"
+        }
+      },
+      {
+        "path": "legal/overview",
+        "metatags": {
+          "keywords": "Billions legal documents, supported jurisdictions, payment service terms"
+        }
+      },
+      {
+        "path": "developer/ai-integration-checklist",
+        "metatags": {
+          "keywords": "AI coding agent payment integration, payment API implementation checklist"
+        }
+      }
+    ],
     "metatags": {
       "og:image": "https://billions.works/images/og/og-image.png",
       "twitter:image": "https://billions.works/images/og/og-image.png",
